@@ -1,0 +1,367 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "sans serif", 'Hanken Grotesk';
+    background-color: hsl(221, 100%, 96%);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: hsl(0, 0%, 100%);
+    width: 40rem;
+    height: 30rem;
+    display: grid;
+    grid-template-areas: 'the blue box' 'details';
+    grid-template-columns: 1fr 1fr;
+    border-radius: 1.5rem;
+    box-shadow: hsl(224, 30%, 27%),
+    ;
+}
+
+.the-blue-box{
+    background-image: linear-gradient(hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+    border-radius: 1.5rem;
+    padding: 2rem;
+    display: grid;
+    grid-area: 'the blue box';
+    grid-template-areas: 'result'
+                            'the-circle'
+                        'descriptions';
+    grid-template-rows: auto 1fr auto;
+    row-gap: .5rem;
+}
+
+.result{
+    color: hsl(0, 0%, 100%);
+    font-weight: 350;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.the-circle{
+    display: grid;
+    place-items: center;
+    background-image: linear-gradient(hsla(256, 72%, 46%, 1),
+                        hsla(241, 72%, 46%, 0));
+    width: 14rem;
+    height: 14rem;
+    border-radius: 7rem;
+    place-self: center;  
+}
+
+.the-circle>p{
+    font-weight: 1000;
+    font-size: 6rem;
+    color: hsl(0, 0%, 100%);
+    line-height: 2rem;
+    text-align: center;
+}
+
+.the-circle span{
+    font-weight: 400;
+    font-size: .7rem;
+    color: hsl(221, 100%, 96%);
+}
+
+.descriptions{
+    width: 14rem;
+    font-size: 1rem;
+    font-weight: 300;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+}
+
+.descriptions>h1{
+    font-size: 2.5rem;
+    font-weight: 1000;
+    color: hsl(0, 0%, 100%);
+}
+
+.detials{
+    grid-area: 'details';
+    display: grid;
+    grid-template-areas: 'summary'
+                            'reaction'
+                            'memory'
+                            'verbal'
+                            'visual'
+                            'continue';
+    grid-template-rows: auto auto auto auto auto auto;
+    row-gap: .5rem;
+    padding: 2rem;
+}
+
+.summary{
+    color: hsl(224, 30%, 27%);
+    grid-area: 'summary';
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+.cards{
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 1.5rem;
+}
+
+.percentage{
+    color: hsl(224, 30%, 27%);
+    font-weight: 1000;
+}
+
+.percentage>span{
+    font-weight: 800;
+    color: hsl(241, 100%, 89%);
+}
+
+.icon-and-name{
+    display: flex;
+    place-items: center;
+}
+
+.icon-and-name>img{
+    width: 1.5rem;
+}
+
+.icon-and-name>p{
+    margin-left: .5rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.reaction{
+    grid-area: 'reaction';
+    color: hsl(0, 100%, 67%);
+}
+
+.memory{
+    grid-area: 'memory';
+    color: hsl(39, 100%, 56%);
+}
+
+.verbal{
+    grid-area: 'verbal';
+    color: hsl(166, 100%, 37%);
+}
+
+.visual{
+    grid-area: 'visual';
+    color: hsl(234, 85%, 45%);
+}
+
+.continue{
+    display: grid;
+    place-items: center;
+    grid-area: 'continue';
+    background-color: hsl(224, 30%, 27%);
+    border-radius: 2rem;
+    height: 2rem;
+}
+
+.continue>p{
+    font-weight: 500;
+    color: hsl(0, 0%, 100%);
+}
+
+.continue:active{
+    cursor: pointer;
+    background-image: linear-gradient(hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+}
+
+@media screen and (max-width: 786px) {
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "sans serif", 'Hanken Grotesk';
+    background-color: hsl(221, 100%, 96%);
+    width: 100vw;
+    height: 100vh;
+}
+
+.container{
+    background-color: hsl(0, 0%, 100%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    /* grid-template-areas: 'the blue box'
+                        'details'; */
+    /* grid-template-rows: 1fr 1fr; */
+    flex-direction: column;
+}
+
+.the-blue-box{
+    background-color: hsl(241, 81%, 54%);
+    border-radius: 0rem 0rem 1.4rem 1.5rem;
+    padding: 2rem;
+    display: grid;
+    grid-area: 'the blue box';
+    grid-template-areas: 'result'
+                            'the-circle'
+                        'descriptions';
+    grid-template-rows: auto 1fr auto;
+    row-gap: .5rem;
+    place-items: center;
+}
+
+.result{
+    color: hsl(0, 0%, 100%);
+    font-weight: 350;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.the-circle{
+    display: grid;
+    place-items: center;
+    background-image: linear-gradient(hsla(256, 72%, 46%, 1),
+                        hsla(241, 72%, 46%, 0));
+    width: 14rem;
+    height: 14rem;
+    border-radius: 7rem;
+    place-self: center;  
+}
+
+.the-circle>p{
+    font-weight: 1000;
+    font-size: 6rem;
+    color: hsl(0, 0%, 100%);
+    line-height: 2rem;
+    text-align: center;
+}
+
+.the-circle span{
+    font-weight: 400;
+    font-size: .7rem;
+    color: hsl(221, 100%, 96%);
+}
+
+.descriptions{
+    width: 14rem;
+    font-size: 1rem;
+    font-weight: 300;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+}
+
+.descriptions>h1{
+    font-size: 2.5rem;
+    font-weight: 1000;
+    color: hsl(0, 0%, 100%);
+}
+
+.detials{
+    grid-area: 'details';
+    display: grid;
+    grid-template-areas: 'summary'
+                            'reaction'
+                            'memory'
+                            'verbal'
+                            'visual'
+                            'continue';
+    grid-template-rows: auto auto auto auto auto auto;
+    row-gap: .5rem;
+    padding: 2rem;
+}
+
+.summary{
+    color: hsl(224, 30%, 27%);
+    grid-area: 'summary';
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+.cards{
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 1.5rem;
+}
+
+.percentage{
+    color: hsl(224, 30%, 27%);
+    font-weight: 1000;
+}
+
+.percentage>span{
+    font-weight: 800;
+    color: hsl(241, 100%, 89%);
+}
+
+.icon-and-name{
+    display: flex;
+    place-items: center;
+}
+
+.icon-and-name>img{
+    width: 1.5rem;
+}
+
+.icon-and-name>p{
+    margin-left: .5rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.reaction{
+    grid-area: 'reaction';
+    color: hsl(0, 100%, 67%);
+}
+
+.memory{
+    grid-area: 'memory';
+    color: hsl(39, 100%, 56%);
+}
+
+.verbal{
+    grid-area: 'verbal';
+    color: hsl(166, 100%, 37%);
+}
+
+.visual{
+    grid-area: 'visual';
+    color: hsl(234, 85%, 45%);
+}
+
+.continue{
+    display: grid;
+    place-items: center;
+    grid-area: 'continue';
+    background-color: hsl(224, 30%, 27%);
+    border-radius: 2rem;
+    height: 2rem;
+}
+
+.continue>p{
+    font-weight: 500;
+    color: hsl(0, 0%, 100%);
+}
+
+.continue:active{
+    cursor: pointer;
+    background-image: linear-gradient(hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+}
+}
